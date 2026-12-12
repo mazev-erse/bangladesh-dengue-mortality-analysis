@@ -35,6 +35,33 @@ Statistical analysis, surveillance dataset compilation, automated reporting, and
 
 ---
 
+## Report Preview
+
+Full anonymized report: **[sta102 Assignment.pdf](sta102%20Assignment.pdf)** | **[sta102 Assignment.docx](sta102%20Assignment.docx)**
+
+| Overview & Data Description (Page 1) | Division-Wise Distribution & Pie Chart (Page 3) |
+| :---: | :---: |
+| ![Report Page 1](assets/report_preview/page_01_overview.png) | ![Report Page 3](assets/report_preview/page_03_division_pie.png) |
+
+| Dhaka Hospital Sector & Area Analysis (Page 5) | Grouped Quantitative Distribution & Histogram (Page 7) |
+| :---: | :---: |
+| ![Report Page 5](assets/report_preview/page_05_hospital_sector.png) | ![Report Page 7](assets/report_preview/page_07_histogram.png) |
+
+<details>
+<summary><strong>More Report Pages (Frequency Polygon, Box Plots, Poisson Modeling &amp; Summary)</strong></summary>
+
+| Frequency Polygon & Ogive (Page 8) | Descriptive Statistics & Box Plots (Page 10) |
+| :---: | :---: |
+| ![Report Page 8](assets/report_preview/page_08_polygon_ogive.png) | ![Report Page 10](assets/report_preview/page_10_descriptive_stats.png) |
+
+| Poisson Distribution Modeling (Page 11) | Summary & Key Findings (Page 13) |
+| :---: | :---: |
+| ![Report Page 11](assets/report_preview/page_11_poisson.png) | ![Report Page 13](assets/report_preview/page_13_summary.png) |
+
+</details>
+
+---
+
 ## Analysis Scope
 
 1. **Data Description** — Source documentation (DGHS daily bulletins), study window, qualitative/quantitative variables, and hospital/district observation counts across all 8 divisions and 64 districts.
@@ -60,6 +87,7 @@ Statistical analysis, surveillance dataset compilation, automated reporting, and
 ├── STA102_Assignment_Complete_Explainer_and_Viva_Guide.pdf # Study & viva preparation guide
 ├── STA102_Dengue_Deaths_Presentation.pptx                # Project presentation slides
 ├── STA102_Presentation.pptx                              # Presentation deck
+├── assets/report_preview/                                # Rendered PNG previews of the anonymized report
 ├── pdfs/                                                 # Raw DGHS daily surveillance PDFs (by date)
 ├── pdfs_indexed/                                         # Indexed DGHS surveillance PDFs
 └── *.py                                                  # Python scripts for dataset, Excel, chart & report generation
