@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Personal / sensitive files
+student_id*
+STA102_Assignment_Cover_Page.png
+_private_originals/
+
+# Temporary Office lock files
+~$*
+
+# OS metadata
+.DS_Store
+Thumbs.db
